@@ -190,24 +190,9 @@ export default function Home() {
             </div>
             
             <div className="grid grid-cols-1 lg:grid-cols-10 gap-6 items-center">
-              <div className="lg:col-span-7 w-full flex gap-4 overflow-x-auto overflow-y-hidden whitespace-nowrap pb-4 snap-x custom-scrollbar">
-                
-                {/* PDF 1 - By-Election Tineline */}
-                <a 
-                  href="/assets/By_Election_Timeline_2026-27.pdf" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="relative block w-32 h-32 flex-shrink-0 rounded-xl overflow-hidden snap-start group shadow-sm hover:shadow-md transition-shadow"
-                >
-                  <img src={BITS} alt="By-Election Timeline" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-black/5 to-transparent pointer-events-none"></div>
-                  <div className="absolute bottom-2 left-2 right-2 pointer-events-none">
-                    <span className="text-white text-xs font-bold whitespace-normal line-clamp-2 leading-tight">By-Election Timeline</span>
-                  </div>
-                </a>
-                
+              <div className="lg:col-span-7 w-full flex gap-4 overflow-x-auto overflow-y-hidden whitespace-nowrap pb-4 snap-x custom-scrollbar">                
 
-                {/* PDF 2 - Election Guidelines */}
+                {/* PDF 1 - Election Guidelines */}
                 <a 
                   href="/assets/Election_Guidelines_2026-27.pdf" 
                   target="_blank" 
@@ -221,7 +206,7 @@ export default function Home() {
                   </div>
                 </a>
 
-                {/* PDF 3 - Grey Period Guidelines */}
+                {/* PDF 2 - Grey Period Guidelines */}
                 <a 
                   href="/assets/Grey_Period_Guidelines_2026-27.pdf" 
                   target="_blank" 
@@ -235,7 +220,7 @@ export default function Home() {
                   </div>
                 </a>
                 
-                {/* PDF 4 - SU Constitution */}
+                {/* PDF 3 - SU Constitution */}
                 <a 
                   href="/assets/SU_Constitution_2024.pdf" 
                   target="_blank" 
@@ -249,7 +234,7 @@ export default function Home() {
                   </div>
                 </a>
 
-                {/* PDF 5 - Procedure Manual */}
+                {/* PDF 4 - Procedure Manual */}
                 <a 
                   href="/assets/Procedure_Manual.pdf" 
                   target="_blank" 
@@ -263,7 +248,7 @@ export default function Home() {
                   </div>
                 </a>
 
-                {/* PDF 6 - Oasis Charter */}
+                {/* PDF 5 - Oasis Charter */}
                 <a 
                   href="/assets/Oasis_Charter.pdf" 
                   target="_blank" 
@@ -277,7 +262,7 @@ export default function Home() {
                   </div>
                 </a>
 
-                {/* PDF 7 - APOGEE Charter */}
+                {/* PDF 6 - APOGEE Charter */}
                 <a 
                   href="/assets/APOGEE_Charter.pdf" 
                   target="_blank" 
