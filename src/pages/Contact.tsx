@@ -17,46 +17,16 @@ export default function Contact() {
               Election Commissioners
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              {/* Card 1 */}
-              <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-xs flex flex-col hover:shadow-md transition-shadow">
-                <span className="font-heading text-lg text-gray-900">Ansh Katyayan</span>
-                <span className="font-sans text-sm text-gray-500 mb-3">2023B1AB1303P</span>
-                <span className="font-bold text-m text-gray-500">+91 91521 56566</span>
-              </div>
-              {/* Card 2 */}
-              <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-xs flex flex-col hover:shadow-md transition-shadow">
-                <span className="font-heading text-lg text-gray-900">Navaneetha G</span>
-                <span className="font-sans text-sm text-gray-500 mb-3">2023B4A71046P</span>
-                <span className="font-bold text-m text-gray-500">+91 96060 64555</span>
-              </div>
-              {/* Card 3 */}
-              <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-xs flex flex-col hover:shadow-md transition-shadow">
-                <span className="font-heading text-lg text-gray-900">Pratham Madhogaria</span>
-                <span className="font-sans text-sm text-gray-500 mb-3">2023B1A10817P</span>
-                <span className="font-bold text-m text-gray-500">+91 96744 19787</span>
-              </div>
-            </div>
-          </section>
-
-          {/* Volunteers */}
-          <section>
-            <h2 className="text-2xl font-heading text-gray-900 mb-4 border-b border-gray-200 pb-2">
-              Volunteers
-            </h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              {/* Card 1 */}
               <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-xs flex flex-col hover:shadow-md transition-shadow">
                 <span className="font-heading text-lg text-gray-900">Abhirup Tapadar</span>
                 <span className="font-sans text-sm text-gray-500 mb-3">2024A3PS0370P</span>
                 <span className="font-bold text-m text-gray-500">+91 98190 83430</span>
               </div>
-              {/* Card 2 */}
               <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-xs flex flex-col hover:shadow-md transition-shadow">
                 <span className="font-heading text-lg text-gray-900">Arnaaz Kaur</span>
                 <span className="font-sans text-sm text-gray-500 mb-3">2024A8PS0663P</span>
                 <span className="font-bold text-m text-gray-500">+91 90410 43132</span>
               </div>
-              {/* Card 3 */}
               <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-xs flex flex-col hover:shadow-md transition-shadow">
                 <span className="font-heading text-lg text-gray-900">Saniya Gadhave</span>
                 <span className="font-sans text-sm text-gray-500 mb-3">2024A1PS1344P</span>
@@ -64,6 +34,32 @@ export default function Contact() {
               </div>
             </div>
           </section>
+
+          {/* Volunteers */}
+          {/*
+          <section>
+            <h2 className="text-2xl font-heading text-gray-900 mb-4 border-b border-gray-200 pb-2">
+              Volunteers
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-xs flex flex-col hover:shadow-md transition-shadow">
+                <span className="font-heading text-lg text-gray-900">Abhirup Tapadar</span>
+                <span className="font-sans text-sm text-gray-500 mb-3">2024A3PS0370P</span>
+                <span className="font-bold text-m text-gray-500">+91 98190 83430</span>
+              </div>
+              <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-xs flex flex-col hover:shadow-md transition-shadow">
+                <span className="font-heading text-lg text-gray-900">Arnaaz Kaur</span>
+                <span className="font-sans text-sm text-gray-500 mb-3">2024A8PS0663P</span>
+                <span className="font-bold text-m text-gray-500">+91 90410 43132</span>
+              </div>
+              <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-xs flex flex-col hover:shadow-md transition-shadow">
+                <span className="font-heading text-lg text-gray-900">Saniya Gadhave</span>
+                <span className="font-sans text-sm text-gray-500 mb-3">2024A1PS1344P</span>
+                <span className="font-bold text-m text-gray-500">+91 97653 64979</span>
+              </div>
+            </div>
+          </section>
+          */}
         </div>
 
         {/* Right Column: Report Guideline Violations */}
