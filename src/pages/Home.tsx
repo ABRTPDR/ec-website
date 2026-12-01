@@ -250,7 +250,7 @@ export default function Home() {
 
                 {/* PDF 5 - Oasis Charter */}
                 <a 
-                  href="/assets/Oasis_Charter.pdf" 
+                  href="/assets/Oasis_Charter_2026-27.pdf" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="relative block w-32 h-32 flex-shrink-0 rounded-xl overflow-hidden snap-start group shadow-sm hover:shadow-md transition-shadow"
